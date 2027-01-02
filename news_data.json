@@ -1,38 +1,38 @@
 {
-  "updated_at": "2027-01-01T15:42:34.507815",
+  "updated_at": "2027-01-02T14:21:31.768387",
   "news": [
     {
       "startup_id": "stripe",
       "startup_name": "Stripe",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "summary": "Nessuna notizia recente trovata.",
       "has_news": false
     },
     {
       "startup_id": "revolut",
       "startup_name": "Revolut",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "summary": "Nessuna notizia recente trovata.",
       "has_news": false
     },
     {
       "startup_id": "scalapay",
       "startup_name": "Scalapay",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "summary": "Nessuna notizia recente trovata.",
       "has_news": false
     },
     {
       "startup_id": "satispay",
       "startup_name": "Satispay",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "summary": "Nessuna notizia recente trovata.",
       "has_news": false
     },
     {
       "startup_id": "sumeria",
       "startup_name": "Sumeria (ex Lydia)",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "summary": "Nessuna notizia recente trovata.",
       "has_news": false
     }
